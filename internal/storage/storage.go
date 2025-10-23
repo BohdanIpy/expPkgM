@@ -3,7 +3,7 @@ package storage
 import (
 	"fmt"
 
-	"github.com/BohdanIpy/256_modules/internal/file"
+	"github.com/BohdanIpy/256_modules/v2/internal/file"
 	"github.com/google/uuid"
 )
 
@@ -11,7 +11,7 @@ type Storage struct {
 	file map[uuid.UUID]*file.File
 }
 
-func NewStorage() *Storage {
+func NewStorage(empty string) *Storage {
 	return &Storage{
 		file: make(map[uuid.UUID]*file.File),
 	}

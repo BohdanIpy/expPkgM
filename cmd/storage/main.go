@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/BohdanIpy/256_modules/internal/storage"
+	"github.com/BohdanIpy/256_modules/v2/internal/storage"
 )
 
 func main() {
-	st := storage.NewStorage()
+	st := storage.NewStorage("")
 	file, err := st.Upload("text.txt", []byte("some data"))
 	if err != nil {
 		log.Fatal("cannot upload file")
